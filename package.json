@@ -4,7 +4,7 @@
   "description": "Rebatiza: renomeia arquivos em lote com passos combináveis (substituir, numerar, data da foto, limpar acentos, maiúsculas), prévia ao vivo, conflitos resolvidos antes, renomeação em duas etapas e desfazer. Linha de comando e painel local. Node.js sem dependências de produção.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "bin": {
     "rebatiza": "bin/rebatiza.js"

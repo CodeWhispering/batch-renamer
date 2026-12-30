@@ -2,7 +2,7 @@
 
 # Rebatiza — renomeador de arquivos em lote
 
-[![Testes](https://github.com/NullVulp/batch-renamer/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/batch-renamer/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/batch-renamer/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/batch-renamer/actions/workflows/testes.yml)
 
 Renomeia muitos arquivos de uma vez combinando **passos**: substituir texto (inclusive com expressão regular), inserir, remover, mudar maiúsculas, limpar acentos e símbolos, numerar, montar o nome com a **data em que a foto foi tirada** e ajustar a extensão. A **prévia é ao vivo**: cada mudança mostra na hora como cada arquivo vai se chamar, com o trecho alterado marcado. Os conflitos são resolvidos antes de renomear e tudo pode ser **desfeito**.
 
