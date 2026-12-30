@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rebatiza: renomeia arquivos em lote com prévia ao vivo, conflitos resolvidos antes e desfazer." />
+    <meta name="theme-color" content="#1c2541" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Rebatiza — renomeador de arquivos em lote</title>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#renomear"><span class="brand__tape" aria-hidden="true">RE</span>Rebatiza</a>
+      <nav class="nav" aria-label="Seções">
+        <a href="#renomear">Renomear</a>
+        <a href="#historico">Histórico</a>
+        <a href="#modelos">Modelos</a>
+      </nav>
+      <p class="top__note">Roda só neste computador</p>
+    </header>
+    <main id="main" class="main"></main>
+    <dialog class="dialog" id="dialog"></dialog>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
